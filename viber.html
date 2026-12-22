@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Connect on Viber</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      /* Viber ခရမ်းရောင် Gradient Background */
+      background: radial-gradient(circle at top left, #a77dff 0%, #7360f2 45%, #59267c 100%);
+      color: #ffffff;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 400px;
+      background: #141615;
+      border-radius: 24px;
+      padding: 40px 28px 32px;
+      text-align: center;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+    }
+
+    .logo-wrap {
+      width: 84px;
+      height: 84px;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      background: #7360f2;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: 0.5px;
+      color: #fff;
+    }
+
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    h1 {
+      font-size: 30px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      letter-spacing: -0.3px;
+    }
+
+    .subtitle {
+      font-size: 15px;
+      line-height: 1.5;
+      color: #b4b9b6;
+      margin-bottom: 28px;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 15px 18px;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+      transition: transform 0.15s ease, opacity 0.15s ease, background 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: #7360f2;
+      color: #ffffff;
+      margin-bottom: 14px;
+      box-shadow: 0 8px 24px rgba(115, 96, 242, 0.35);
+    }
+
+    .btn-primary:hover {
+      background: #8473f5;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: #ffffff;
+      border: 1px solid #353937;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .status {
+      margin-top: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 18px;
+      font-size: 13px;
+      color: #b4b9b6;
+    }
+
+    .online {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #17c964;
+      box-shadow: 0 0 8px rgba(23, 201, 100, 0.8);
+    }
+
+    .status strong {
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- 1. ပုံ URL ပြောင်းရန်နေရာ (src="..." ထဲမှာ ပုံ link ထည့်ပါ) -->
+    <div class="logo-wrap">
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Viber_logo.png"
+        alt="Viber"
+        onerror="this.style.display='none'; this.parentElement.textContent='VIBER';"
+      />
+    </div>
+
+    <!-- 2. နာမည် (Title) နဲ့ စာသား ပြောင်းရန်နေရာ -->
+    <h1>Connect on Viber</h1>
+    <p class="subtitle">
+      Player support, one message away. Real people answer in minutes, 24/7.
+    </p>
+
+    <!-- 3. Viber Link ပြောင်းရန်နေရာ -->
+    <a class="btn btn-primary" href="viber://pa?chatURI=kmp21skm">
+      Open Viber
+    </a>
+
+    <!-- 4. Download Link -->
+    <a
+      class="btn btn-secondary"
+      href="https://www.viber.com/en/download/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Download Viber
+    </a>
+
+    <!-- 5. Status Bar -->
+    <div class="status">
+      <span class="online"><span class="dot"></span>Online now</span>
+      <span>Avg. reply <strong>2 min</strong></span>
+    </div>
+  </div>
+</body>
+</html>
