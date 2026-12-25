@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="my">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M9 SHAN KOE MEE</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 100%; height: 100%; overflow: hidden;
+      background: #0d0b1e;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans Myanmar", sans-serif;
+    }
+    .stage {
+      position: relative; width: 100vw; height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+      background: radial-gradient(circle at 50% 35%, #3a246b 0%, #14102b 75%);
+    }
+    .scene {
+      position: relative; width: 100%; height: 100%;
+      display: flex; align-items: center; justify-content: center; overflow: hidden;
+    }
+    .bg-img {
+      width: 100%; height: 100%; object-fit: cover; display: block;
+    }
+    .account-btn {
+      position: absolute; left: 50%; bottom: 12%; transform: translateX(-50%);
+      z-index: 5; display: inline-flex; align-items: center; gap: 12px;
+      padding: 12px 38px; border-radius: 14px; text-decoration: none;
+      color: #fff; font-size: clamp(18px, 2.4vw, 32px); font-weight: 800;
+      background: linear-gradient(180deg, #c66bff 0%, #8e38f5 52%, #6818cf 100%);
+      border: 2px solid #e7b8ff;
+      box-shadow: 0 6px 0 #450b96, 0 14px 30px rgba(142, 56, 245, 0.65);
+      cursor: pointer;
+    }
+    .account-icon {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: #fff; color: #6818cf; border-radius: 6px;
+      padding: 4px 8px; font-size: clamp(13px, 1.5vw, 20px); line-height: 1;
+    }
+  </style>
+</head>
+<body>
+  <div class="stage">
+    <div class="scene">
+      <img
+        src="./bg.jpg"
+        alt="M9 Shan Koe Mee"
+        class="bg-img"
+        onerror="this.style.display='none';"
+      />
+      <a
+        class="account-btn"
+        href="http://m9skm.com/game373/index.html"
+        rel="noopener noreferrer"
+      >
+        <span class="account-icon">☰</span>
+        <span>အကောင့်</span>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
